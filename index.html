@@ -6,188 +6,276 @@
     <title>Trading Pro | Inversiones Inteligentes</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=13">
     <link rel="icon" type="image/x-icon" href="./favicon.ico?v=13">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500&display=swap">
     <style>
         :root {
-            --primario: #0a192f;
-            --secundario: #172a45;
-            --acento: #64ffda;
-            --texto: #ccd6f6;
+            color-scheme: light;
+            --fondo: #e3edfb;
+            --franja: #d2e1f7;
+            --linea: #b3c9e8;
+            --tinta: #0a192f;
+            --texto: #34496b;
+            --azul: #1a56b8;
             --blanco: #ffffff;
+            --serif: 'Newsreader', Georgia, serif;
         }
+
+        * { box-sizing: border-box; min-width: 0; }
+        html { scroll-behavior: smooth; }
 
         body {
-            font-family: 'Segoe UI', sans-serif;
             margin: 0;
-            background-color: var(--primario);
+            font: 16px/1.55 'Inter', 'Segoe UI', sans-serif;
+            background: var(--fondo);
             color: var(--texto);
-            line-height: 1.6;
-            overflow-x: hidden;
+            overflow-x: clip;
         }
 
-        /* --- WIDGET CINTA DE PRECIOS --- */
-        .tradingview-widget-container {
-            width: 100%;
-            background: #000;
+        a { color: inherit; text-decoration: none; }
+        a:focus-visible, button:focus-visible { outline: 2px solid var(--azul); outline-offset: 3px; }
+        h1, h2, h3 { font-family: var(--serif); font-weight: 500; color: var(--tinta); margin: 0; text-wrap: balance; }
+        .ancho { max-width: 1240px; margin: 0 auto; padding-inline: max(4vw, 16px); }
+
+        /* --- CABECERA --- */
+        .cabecera { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 4px 32px; padding-block: 18px; }
+        .logo { font-size: 1.4rem; font-weight: 600; color: var(--tinta); }
+        nav { display: flex; flex-wrap: wrap; gap: 0 24px; }
+        nav a { color: var(--tinta); font-size: 0.95rem; font-weight: 500; padding: 10px 0; }
+        nav a:hover { color: var(--azul); }
+
+        .cinta { background: var(--franja); border-block: 1px solid var(--linea); min-height: 46px; }
+
+        .hero { padding-block: 48px 40px; }
+        .hero h1 { font-size: clamp(2.2rem, 5vw, 3.25rem); line-height: 1.05; }
+        .hero p { margin: 12px 0 0; font-size: 1.1rem; }
+
+        /* --- NOTICIAS --- */
+        .noticias { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 0 56px; padding-bottom: 64px; }
+        .titulo { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-top: 1px solid var(--linea); padding-block: 28px 20px; }
+        .titulo h2 { font-size: 2rem; line-height: 1.1; }
+        .titulo p { margin: 0; font-size: 0.875rem; }
+
+        .categorias { grid-column: 2; grid-row: 2; align-self: start; position: sticky; top: 20px; display: flex; flex-direction: column; border-left: 1px solid var(--linea); }
+        .categorias button { font: inherit; font-size: 0.95rem; text-align: left; color: var(--texto); background: none; border: 0; padding: 9px 16px; cursor: pointer; }
+        .categorias button:hover { color: var(--azul); }
+        .categorias button[aria-pressed="true"] { color: var(--tinta); font-weight: 600; background: var(--franja); }
+
+        .columna { grid-column: 1; grid-row: 2; }
+        .noticia { padding-block: 24px; border-top: 1px solid var(--linea); }
+        .noticia:first-child { border-top: 0; padding-top: 0; }
+        .meta { margin: 0 0 6px; font-size: 0.875rem; }
+        .meta b { color: var(--azul); font-weight: 600; }
+        .noticia h3 { font-size: 1.5rem; line-height: 1.2; }
+        .noticia:first-child h3 { font-size: clamp(1.9rem, 4vw, 2.6rem); line-height: 1.1; }
+        .noticia h3 a:hover { color: var(--azul); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+        .resumen { margin: 8px 0 0; max-width: 66ch; }
+        .tickers { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+        .tickers:empty { display: none; }
+        .mas { font: inherit; font-weight: 600; color: var(--blanco); background: var(--tinta); border: 0; border-radius: 4px; padding: 13px 24px; margin-top: 8px; cursor: pointer; }
+        .mas:hover { background: var(--azul); }
+        [hidden] { display: none !important; }
+
+        /* --- ANALISIS --- */
+        .analisis { background: var(--franja); border-block: 1px solid var(--linea); }
+        .analisis > div { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; padding-block: 56px; }
+        .info-text { flex: 1 1 320px; max-width: 520px; }
+        .info-text h2 { font-size: 2rem; line-height: 1.1; }
+        .widget-box { flex: 0 1 400px; background: var(--blanco); border: 1px solid var(--linea); border-radius: 6px; padding: 12px; }
+        .btn-cta { display: inline-block; margin-top: 12px; border: 1px solid var(--tinta); color: var(--tinta); font-weight: 600; padding: 12px 24px; border-radius: 4px; }
+        .btn-cta:hover { background: var(--tinta); color: var(--blanco); }
+
+        footer { padding-block: 36px; font-size: 0.875rem; }
+        footer p { margin: 0 0 8px; max-width: 80ch; }
+
+        @media (max-width: 800px) {
+            nav { gap: 0 18px; }
+            nav a { font-size: 0.9rem; }
+            .hero { padding-block: 32px; }
+            .noticias { grid-template-columns: minmax(0, 1fr); }
+            .categorias { grid-column: 1; grid-row: auto; position: static; flex-direction: row; overflow-x: auto; scrollbar-width: none; gap: 8px; border: 0; padding: 3px 3px 12px; margin-bottom: 16px; }
+            .categorias button { flex: none; border: 1px solid var(--linea); border-radius: 4px; padding: 10px 14px; }
+            .categorias button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--blanco); }
+            .columna { grid-row: auto; }
         }
-
-        header {
-            padding: 20px 50px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(10, 25, 47, 0.95);
-            border-bottom: 1px solid var(--secundario);
-        }
-
-        .logo { font-size: 1.5rem; font-weight: bold; color: var(--acento); }
-        nav a { color: var(--blanco); text-decoration: none; margin-left: 20px; font-size: 0.9rem; }
-
-        .hero {
-            padding: 100px 20px;
-            text-align: center;
-            background: radial-gradient(circle at center, #172a45 0%, #0a192f 100%);
-        }
-
-        .hero h1 { font-size: 3rem; color: var(--blanco); margin-bottom: 20px; }
-
-        /* --- CONTENEDOR DE WIDGET ANALISIS --- */
-        .market-analysis {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 40px;
-            padding: 60px 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .widget-box {
-            background: var(--secundario);
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
-        }
-
-        .info-text {
-            max-width: 400px;
-            text-align: left;
-        }
-
-        .btn-cta {
-            display: inline-block;
-            margin-top: 25px;
-            border: 1px solid var(--acento);
-            color: var(--acento);
-            padding: 12px 25px;
-            text-decoration: none;
-            border-radius: 4px;
-            transition: 0.3s;
-        }
-
-        .btn-cta:hover { background: rgba(100, 255, 218, 0.1); }
-
-        /* --- NOTICIAS DEL MERCADO --- */
-        .market-news {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 20px 60px;
-            box-sizing: border-box;
-        }
-
-        .market-news h2 { color: var(--blanco); text-align: center; margin-bottom: 30px; }
-
-        footer { text-align: center; padding: 40px; border-top: 1px solid var(--secundario); margin-top: 50px; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
 </head>
 <body>
 
-    <div class="tradingview-widget-container">
-        <div class="tradingview-widget-container__widget"></div>
-        <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
-        {
-        "symbols": [
-            { "proName": "FX_IDC:EURUSD", "title": "EUR/USD" },
-            { "proName": "BITSTAMP:BTCUSD", "title": "Bitcoin" },
-            { "proName": "BITSTAMP:ETHUSD", "title": "Ethereum" },
-            { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
-            { "proName": "OANDA:XAUUSD", "title": "Oro" }
-        ],
-        "showSymbolLogo": true,
-        "colorTheme": "dark",
-        "isTransparent": false,
-        "displayMode": "adaptive",
-        "locale": "es"
-        }
-        </script>
-    </div>
-
-    <header>
-        <div class="logo">MDINVESTMENT</div>
+    <header class="ancho cabecera">
+        <a class="logo" href="./">MDINVESTMENT</a>
         <nav>
-            <a href="#">Mercados</a>
+            <a href="#noticias">Noticias</a>
+            <a href="#mercados">Mercados</a>
             <a href="#">Estrategias</a>
             <a href="#">Contacto</a>
         </nav>
     </header>
 
-    <section class="hero">
+    <div class="cinta">
+        <div class="tradingview-widget-container">
+            <div class="tradingview-widget-container__widget"></div>
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-ticker-tape.js" async>
+            {
+            "symbols": [
+                { "proName": "FX_IDC:EURUSD", "title": "EUR/USD" },
+                { "proName": "BITSTAMP:BTCUSD", "title": "Bitcoin" },
+                { "proName": "BITSTAMP:ETHUSD", "title": "Ethereum" },
+                { "proName": "FOREXCOM:SPXUSD", "title": "S&P 500" },
+                { "proName": "OANDA:XAUUSD", "title": "Oro" }
+            ],
+            "showSymbolLogo": true,
+            "colorTheme": "light",
+            "isTransparent": true,
+            "displayMode": "adaptive",
+            "locale": "es"
+            }
+            </script>
+        </div>
+    </div>
+
+    <section class="ancho hero">
         <h1>Maximiza tus Inversiones</h1>
         <p>Análisis técnico avanzado y ejecución precisa en los mercados financieros.</p>
     </section>
 
-    <section class="market-analysis">
-        <div class="info-text">
-            <h2 style="color: var(--blanco);">Análisis en Tiempo Real</h2>
-            <p>Utilizamos algoritmos de última generación para identificar las mejores oportunidades de entrada y salida.</p>
-            <p>Nuestra plataforma te permite visualizar la tendencia del mercado de forma instantánea, ayudándote a tomar decisiones informadas.</p>
-            <a href="#" class="btn-cta">Posiciones</a>
+    <section class="ancho noticias" id="noticias">
+        <div class="titulo">
+            <h2>Últimas noticias del mercado</h2>
+            <p id="actualizado"></p>
         </div>
+        <div class="categorias" id="categorias" role="group" aria-label="Filtrar por categoría"></div>
+        <div class="columna">
+            <div id="lista" aria-live="polite"><p>Cargando noticias…</p></div>
+            <button class="mas" id="mas" type="button" hidden>Ver más noticias</button>
+        </div>
+    </section>
 
-        <div class="widget-box">
-            <div class="tradingview-widget-container">
-                <div class="tradingview-widget-container__widget"></div>
-                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js" async>
-                {
-                "interval": "1m",
-                "width": 350,
-                "isTransparent": false,
-                "height": 380,
-                "symbol": "SP:SPX",
-                "showIntervalTabs": true,
-                "locale": "es",
-                "colorTheme": "dark"
-                }
-                </script>
+    <section class="analisis" id="mercados">
+        <div class="ancho">
+            <div class="info-text">
+                <h2>Análisis en Tiempo Real</h2>
+                <p>Utilizamos algoritmos de última generación para identificar las mejores oportunidades de entrada y salida.</p>
+                <p>Nuestra plataforma te permite visualizar la tendencia del mercado de forma instantánea, ayudándote a tomar decisiones informadas.</p>
+                <a href="#" class="btn-cta">Posiciones</a>
+            </div>
+
+            <div class="widget-box">
+                <div class="tradingview-widget-container">
+                    <div class="tradingview-widget-container__widget"></div>
+                    <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-technical-analysis.js" async>
+                    {
+                    "interval": "1m",
+                    "width": "100%",
+                    "isTransparent": true,
+                    "height": 380,
+                    "symbol": "SP:SPX",
+                    "showIntervalTabs": true,
+                    "locale": "es",
+                    "colorTheme": "light"
+                    }
+                    </script>
+                </div>
             </div>
         </div>
     </section>
 
-    <section class="market-news">
-        <h2>Noticias del Mercado</h2>
-        <div class="widget-box">
-            <div class="tradingview-widget-container">
-                <div class="tradingview-widget-container__widget"></div>
-                <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js" async>
-                {
-                "feedMode": "all_symbols",
-                "colorTheme": "dark",
-                "isTransparent": false,
-                "displayMode": "regular",
-                "width": "100%",
-                "height": 550,
-                "locale": "es"
-                }
-                </script>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <p>&copy; 2026 Trading System. Datos en tiempo real por TradingView.</p>
-        <p style="color: #666; font-size: 12px; max-width: 800px; margin: 0 auto;">
-            Aviso legal: Las inversiones en mercados financieros conllevan riesgos. Los resultados pasados no garantizan rendimientos futuros.
-        </p>
+    <footer class="ancho">
+        <p>&copy; 2026 Trading System. Datos en tiempo real por TradingView. Titulares de Cinco Días, Bloomberg Línea e Investing.com; cada noticia enlaza a su publicación original.</p>
+        <p>Aviso legal: Las inversiones en mercados financieros conllevan riesgos. Los resultados pasados no garantizan rendimientos futuros.</p>
     </footer>
 
+    <script type="module" src="https://widgets.tradingview-widget.com/w/es/tv-ticker-tag.js"></script>
+    <script>
+    {
+        // El flujo de GitHub Actions actualiza la rama "datos"; news.json es la copia de respaldo.
+        const FUENTES = ['https://raw.githubusercontent.com/wmoreno0814/mdinvestment/datos/news.json', './news.json'];
+        const ORDEN = ['Mercados', 'Acciones', 'Economía', 'Materias primas', 'Divisas', 'LatAm'];
+        const PAGINA = 10;
+        const $ = id => document.getElementById(id);
+        let noticias = [], categoria = 'Todas', visibles = PAGINA;
+
+        // Los textos vienen de terceros: siempre textContent, nunca HTML.
+        const crear = (etiqueta, clase, texto) => {
+            const e = document.createElement(etiqueta);
+            if (clase) e.className = clase;
+            if (texto) e.textContent = texto;
+            return e;
+        };
+
+        const hace = iso => {
+            const min = Math.max(1, Math.round((Date.now() - new Date(iso)) / 60000));
+            const [n, unidad] = min < 60 ? [min, 'minuto'] : min < 1440 ? [Math.round(min / 60), 'hora'] : [Math.round(min / 1440), 'día'];
+            return `hace ${n} ${unidad}${n === 1 ? '' : 's'}`;
+        };
+
+        const tarjeta = n => {
+            const art = crear('article', 'noticia');
+            const meta = crear('p', 'meta');
+            meta.append(crear('b', '', n.categoria), ` · ${n.fuente} · ${hace(n.fecha)}`);
+            const h3 = crear('h3'), a = crear('a', '', n.titulo);
+            if (/^https:\/\//.test(n.url)) a.href = n.url;
+            a.target = '_blank';
+            a.rel = 'noopener';
+            h3.append(a);
+            art.append(meta, h3);
+            if (n.resumen) art.append(crear('p', 'resumen', n.resumen));
+            const tickers = crear('div', 'tickers');
+            for (const s of n.tickers || []) {
+                const t = document.createElement('tv-ticker-tag');
+                t.setAttribute('symbol', s);
+                t.setAttribute('theme', 'light');
+                tickers.append(t);
+            }
+            art.append(tickers);
+            return art;
+        };
+
+        // Portada: abre la última noticia de mercados con resumen y limita las notas breves de
+        // empresas, que si no ocuparían toda la lista. Completas, en la categoría "Acciones".
+        const portada = () => {
+            let breves = 0;
+            const lista = noticias.filter(n => n.categoria !== 'Acciones' || n.resumen || ++breves <= 4);
+            const i = lista.findIndex(n => n.categoria === 'Mercados' && n.resumen);
+            if (i > 0) lista.unshift(...lista.splice(i, 1));
+            return lista;
+        };
+
+        const pintar = () => {
+            const filtradas = categoria === 'Todas' ? portada() : noticias.filter(n => n.categoria === categoria);
+            $('lista').replaceChildren(...filtradas.slice(0, visibles).map(tarjeta));
+            $('mas').hidden = filtradas.length <= visibles;
+            for (const b of $('categorias').children) b.setAttribute('aria-pressed', b.textContent === categoria);
+        };
+
+        const cargar = async () => {
+            for (const url of FUENTES) {
+                try {
+                    const r = await fetch(url);
+                    if (!r.ok) continue;
+                    const datos = await r.json();
+                    if (!datos.noticias?.length) continue;
+                    noticias = datos.noticias;
+                    $('actualizado').textContent = `Actualizado ${hace(datos.actualizado)}`;
+                    const hay = ORDEN.filter(c => noticias.some(n => n.categoria === c));
+                    $('categorias').replaceChildren(...['Todas', ...hay].map(c => {
+                        const b = crear('button', '', c);
+                        b.type = 'button';
+                        b.onclick = () => { categoria = c; visibles = PAGINA; pintar(); };
+                        return b;
+                    }));
+                    pintar();
+                    return;
+                } catch (e) { /* se intenta la siguiente fuente */ }
+            }
+            $('lista').replaceChildren(crear('p', '', 'No se pudieron cargar las noticias. Vuelve a intentarlo en unos minutos.'));
+        };
+
+        $('mas').onclick = () => { visibles += PAGINA; pintar(); };
+        cargar();
+    }
+    </script>
 </body>
 </html>

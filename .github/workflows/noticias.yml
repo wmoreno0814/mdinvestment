@@ -1,0 +1,34 @@
+name: Actualizar noticias
+
+on:
+  schedule:
+    - cron: "7,37 * * * *" # cada 30 minutos
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/noticias.py", ".github/workflows/noticias.yml"]
+
+permissions:
+  contents: write
+
+concurrency: noticias
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar news.json
+        run: |
+          mkdir salida
+          git fetch --depth 1 origin datos && git show FETCH_HEAD:news.json > anterior.json || cp news.json anterior.json
+          python3 scripts/noticias.py salida/news.json anterior.json
+      # La rama "datos" tiene siempre un solo commit: así el historial de main queda limpio.
+      - name: Publicar en la rama datos
+        run: |
+          cd salida
+          git init -q -b datos
+          git add news.json
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Noticias actualizadas"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" datos
