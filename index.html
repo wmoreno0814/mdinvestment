@@ -191,8 +191,9 @@
     <script type="module" src="https://widgets.tradingview-widget.com/w/es/tv-ticker-tag.js"></script>
     <script>
     {
-        // El flujo de GitHub Actions actualiza la rama "datos"; news.json es la copia de respaldo.
-        const FUENTES = ['https://raw.githubusercontent.com/wmoreno0814/mdinvestment/datos/news.json', './news.json'];
+        // 1) Worker de Cloudflare (cloudflare/worker.js), 2) copia de GitHub Actions, 3) copia del repo.
+        const WORKER = '/api/noticias';
+        const FUENTES = [WORKER, 'https://raw.githubusercontent.com/wmoreno0814/mdinvestment/datos/news.json', './news.json'];
         // Cinco Días permite leer su feed desde el navegador: esa fuente va siempre en directo.
         const DIRECTO = 'https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/mercados-financieros/portada';
         const ORDEN = ['Mercados', 'Acciones', 'Economía', 'Materias primas', 'Divisas', 'LatAm'];
@@ -304,7 +305,7 @@
                         return b;
                     }));
                     pintar();
-                    agregarDirecto(datos.actualizado);
+                    if (url !== WORKER) agregarDirecto(datos.actualizado);
                     return;
                 } catch (e) { /* se intenta la siguiente fuente */ }
             }
