@@ -291,7 +291,8 @@
             cargado = Date.now();
             for (const url of FUENTES) {
                 try {
-                    const r = await fetch(url);
+                    // Cloudflare alarga a 4 horas la caché del navegador: se pide siempre la copia actual.
+                    const r = await fetch(url, { cache: 'no-store' });
                     if (!r.ok) continue;
                     const datos = await r.json();
                     if (!datos.noticias?.length) continue;
