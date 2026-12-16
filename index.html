@@ -52,17 +52,23 @@
         .hero p { margin: 12px 0 0; font-size: 1.1rem; }
 
         /* --- NOTICIAS --- */
-        .noticias { display: grid; grid-template-columns: minmax(0, 1fr) 210px; gap: 0 56px; padding-bottom: 64px; }
+        .noticias { display: grid; grid-template-columns: minmax(0, 1fr) 290px; grid-template-rows: auto auto 1fr; gap: 0 56px; padding-bottom: 64px; }
         .titulo { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 24px; border-top: 1px solid var(--linea); padding-block: 28px 20px; }
         .titulo h2 { font-size: 2rem; line-height: 1.1; }
         .titulo p { margin: 0; font-size: 0.875rem; }
 
-        .categorias { grid-column: 2; grid-row: 2; align-self: start; position: sticky; top: 20px; display: flex; flex-direction: column; border-left: 1px solid var(--linea); }
+        .categorias { grid-column: 2; grid-row: 2; align-self: start; display: flex; flex-direction: column; border-left: 1px solid var(--linea); }
         .categorias button { font: inherit; font-size: 0.95rem; text-align: left; color: var(--texto); background: none; border: 0; padding: 9px 16px; cursor: pointer; }
         .categorias button:hover { color: var(--azul); }
         .categorias button[aria-pressed="true"] { color: var(--tinta); font-weight: 600; background: var(--franja); }
 
-        .columna { grid-column: 1; grid-row: 2; }
+        .columna { grid-column: 1; grid-row: 2 / span 2; }
+
+        .populares { grid-column: 2; grid-row: 3; align-self: start; margin-top: 32px; border: 1px solid var(--linea); border-radius: 6px; padding: 18px 16px 6px; }
+        .populares h3 { font-size: 1.35rem; line-height: 1.2; margin-bottom: 12px; }
+        .valor { border-top: 1px solid var(--linea); padding-block: 10px 4px; }
+        .valor p { margin: 0; font-size: 0.875rem; font-weight: 500; color: var(--tinta); }
+        .valor .tradingview-widget-container { height: 92px; overflow: hidden; }
         .noticia { padding-block: 24px; border-top: 1px solid var(--linea); }
         .noticia:first-child { border-top: 0; padding-top: 0; }
         .meta { margin: 0 0 6px; font-size: 0.875rem; }
@@ -93,11 +99,11 @@
             nav { gap: 0 18px; }
             nav a { font-size: 0.9rem; }
             .hero { padding-block: 32px; }
-            .noticias { grid-template-columns: minmax(0, 1fr); }
-            .categorias { grid-column: 1; grid-row: auto; position: static; flex-direction: row; overflow-x: auto; scrollbar-width: none; gap: 8px; border: 0; padding: 3px 3px 12px; margin-bottom: 16px; }
+            .noticias { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
+            .categorias { grid-column: 1; grid-row: auto; flex-direction: row; overflow-x: auto; scrollbar-width: none; gap: 8px; border: 0; padding: 3px 3px 12px; margin-bottom: 16px; }
             .categorias button { flex: none; border: 1px solid var(--linea); border-radius: 4px; padding: 10px 14px; }
             .categorias button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--blanco); }
-            .columna { grid-row: auto; }
+            .columna, .populares { grid-column: 1; grid-row: auto; }
         }
         @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     </style>
@@ -151,6 +157,9 @@
             <div id="lista" aria-live="polite"><p>Cargando noticias…</p></div>
             <button class="mas" id="mas" type="button" hidden>Ver más noticias</button>
         </div>
+        <aside class="populares" id="populares">
+            <h3>Tickers populares</h3>
+        </aside>
     </section>
 
     <section class="analisis" id="mercados">
@@ -183,12 +192,52 @@
     </section>
 
     <footer class="ancho">
-        <p>&copy; 2026 Trading System. Datos en tiempo real por TradingView. Titulares de Cinco Días, Bloomberg Línea e Investing.com; cada noticia enlaza a su publicación original.</p>
+        <p>&copy; 2026 Trading System. Datos de mercado por TradingView; algunos precios pueden tener retraso. Titulares de Cinco Días, Bloomberg Línea e Investing.com; cada noticia enlaza a su publicación original.</p>
         <p>Aviso legal: Las inversiones en mercados financieros conllevan riesgos. Los resultados pasados no garantizan rendimientos futuros.</p>
         <p>La información publicada en mdinvestment.net tiene fines exclusivamente educativos e informativos. No constituye asesoría financiera, recomendación de inversión, ni oferta de compra o venta de valores. Consulte a un profesional antes de tomar decisiones de inversión.</p>
     </footer>
 
     <script type="module" src="https://widgets.tradingview-widget.com/w/es/tv-ticker-tag.js"></script>
+    <script>
+    {
+        const POPULARES = [
+            ['NASDAQ:AAPL', 'Apple'], ['NASDAQ:MSFT', 'Microsoft'], ['NASDAQ:NVDA', 'Nvidia'], ['NASDAQ:TSLA', 'Tesla'],
+            ['NASDAQ:AMZN', 'Amazon'], ['NASDAQ:GOOGL', 'Alphabet'], ['NASDAQ:META', 'Meta'], ['NYSE:JPM', 'JPMorgan Chase']
+        ];
+
+        const montar = (caja, symbol) => {
+            const s = document.createElement('script');
+            s.src = 'https://s3.tradingview.com/external-embedding/embed-widget-mini-symbol-overview.js';
+            s.async = true;
+            s.textContent = JSON.stringify({
+                symbol, width: '100%', height: 92, locale: 'es', dateRange: '1M',
+                colorTheme: 'light', isTransparent: true, chartOnly: false, noTimeScale: true
+            });
+            caja.append(s);
+        };
+
+        // Cada gráfico es un iframe: se carga solo al acercarse a la pantalla.
+        const vigia = new IntersectionObserver(entradas => {
+            for (const e of entradas) {
+                if (!e.isIntersecting) continue;
+                vigia.unobserve(e.target);
+                montar(e.target, e.target.dataset.simbolo);
+            }
+        }, { rootMargin: '300px' });
+
+        for (const [simbolo, nombre] of POPULARES) {
+            const valor = document.createElement('div'), titulo = document.createElement('p'), caja = document.createElement('div');
+            valor.className = 'valor';
+            titulo.textContent = nombre;
+            caja.className = 'tradingview-widget-container';
+            caja.dataset.simbolo = simbolo;
+            caja.innerHTML = '<div class="tradingview-widget-container__widget"></div>';
+            valor.append(titulo, caja);
+            document.getElementById('populares').append(valor);
+            vigia.observe(caja);
+        }
+    }
+    </script>
     <script>
     {
         // 1) Worker de Cloudflare (cloudflare/worker.js), 2) copia de GitHub Actions, 3) copia del repo.
