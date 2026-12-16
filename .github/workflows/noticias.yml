@@ -2,7 +2,8 @@ name: Actualizar noticias
 
 on:
   schedule:
-    - cron: "7,37 * * * *" # cada 30 minutos
+    # GitHub se salta muchas ejecuciones programadas: se pide cada 10 minutos para que entren más.
+    - cron: "3-59/10 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Generar news.json
         run: |
           mkdir salida

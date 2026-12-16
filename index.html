@@ -185,6 +185,7 @@
     <footer class="ancho">
         <p>&copy; 2026 Trading System. Datos en tiempo real por TradingView. Titulares de Cinco Días, Bloomberg Línea e Investing.com; cada noticia enlaza a su publicación original.</p>
         <p>Aviso legal: Las inversiones en mercados financieros conllevan riesgos. Los resultados pasados no garantizan rendimientos futuros.</p>
+        <p>La información publicada en mdinvestment.net tiene fines exclusivamente educativos e informativos. No constituye asesoría financiera, recomendación de inversión, ni oferta de compra o venta de valores. Consulte a un profesional antes de tomar decisiones de inversión.</p>
     </footer>
 
     <script type="module" src="https://widgets.tradingview-widget.com/w/es/tv-ticker-tag.js"></script>
@@ -192,6 +193,8 @@
     {
         // El flujo de GitHub Actions actualiza la rama "datos"; news.json es la copia de respaldo.
         const FUENTES = ['https://raw.githubusercontent.com/wmoreno0814/mdinvestment/datos/news.json', './news.json'];
+        // Cinco Días permite leer su feed desde el navegador: esa fuente va siempre en directo.
+        const DIRECTO = 'https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/mercados-financieros/portada';
         const ORDEN = ['Mercados', 'Acciones', 'Economía', 'Materias primas', 'Divisas', 'LatAm'];
         const PAGINA = 10;
         const $ = id => document.getElementById(id);
@@ -250,7 +253,41 @@
             for (const b of $('categorias').children) b.setAttribute('aria-pressed', b.textContent === categoria);
         };
 
+        const limpiar = t => {
+            const s = new DOMParser().parseFromString(t || '', 'text/html').body.textContent.replace(/\s+/g, ' ').trim();
+            return s.length > 220 ? s.slice(0, 220).replace(/\s\S*$/, '') + '…' : s;
+        };
+
+        const leerDirecto = async () => {
+            try {
+                const r = await fetch(DIRECTO, { signal: AbortSignal.timeout(8000) });
+                if (!r.ok) return [];
+                const xml = new DOMParser().parseFromString(await r.text(), 'text/xml');
+                return [...xml.querySelectorAll('item')].map(i => {
+                    const campo = c => i.getElementsByTagName(c)[0]?.textContent.trim();
+                    return {
+                        titulo: limpiar(campo('title')), resumen: limpiar(campo('description')), url: campo('link') || '',
+                        fuente: 'Cinco Días', categoria: 'Mercados', ms: Date.parse(campo('pubDate'))
+                    };
+                }).filter(n => n.titulo && n.url && n.ms <= Date.now() + 9e5 && Date.now() - n.ms < 96 * 36e5)
+                  .slice(0, 15).map(n => ({ ...n, fecha: new Date(n.ms).toISOString() }));
+            } catch (e) { return []; }
+        };
+
+        const agregarDirecto = async actualizado => {
+            const vivas = await leerDirecto();
+            if (!vivas.length) return;
+            const previas = new Map(noticias.map(n => [n.url, n]));
+            for (const n of vivas) n.tickers = previas.get(n.url)?.tickers;
+            const urls = new Set(vivas.map(n => n.url));
+            noticias = [...vivas, ...noticias.filter(n => !urls.has(n.url))].sort((a, b) => new Date(b.fecha) - new Date(a.fecha));
+            $('actualizado').textContent = `Cinco Días en directo · otras fuentes ${hace(actualizado)}`;
+            pintar();
+        };
+
+        let cargado = 0;
         const cargar = async () => {
+            cargado = Date.now();
             for (const url of FUENTES) {
                 try {
                     const r = await fetch(url);
@@ -267,6 +304,7 @@
                         return b;
                     }));
                     pintar();
+                    agregarDirecto(datos.actualizado);
                     return;
                 } catch (e) { /* se intenta la siguiente fuente */ }
             }
@@ -274,6 +312,10 @@
         };
 
         $('mas').onclick = () => { visibles += PAGINA; pintar(); };
+        // Al volver a una pestaña que llevaba rato abierta, se piden noticias nuevas.
+        document.addEventListener('visibilitychange', () => {
+            if (!document.hidden && Date.now() - cargado > 6e5) cargar();
+        });
         cargar();
     }
     </script>
