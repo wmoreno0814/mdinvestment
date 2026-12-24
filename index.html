@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trading Pro | Inversiones Inteligentes</title>
+    <title>MDINVESTMENT | Noticias de mercados en español</title>
     <link rel="icon" type="image/svg+xml" href="./favicon.svg?v=13">
     <link rel="icon" type="image/x-icon" href="./favicon.ico?v=13">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -192,7 +192,7 @@
     </section>
 
     <footer class="ancho">
-        <p>&copy; 2026 Trading System. Datos de mercado por TradingView; algunos precios pueden tener retraso. Titulares de Cinco Días, Bloomberg Línea e Investing.com; cada noticia enlaza a su publicación original.</p>
+        <p>&copy; 2026 MDINVESTMENT. Datos de mercado por TradingView; algunos precios pueden tener retraso. Titulares de Cinco Días, Bloomberg Línea e Investing.com; cada noticia enlaza a su publicación original.</p>
         <p>Aviso legal: Las inversiones en mercados financieros conllevan riesgos. Los resultados pasados no garantizan rendimientos futuros.</p>
         <p>La información publicada en mdinvestment.net tiene fines exclusivamente educativos e informativos. No constituye asesoría financiera, recomendación de inversión, ni oferta de compra o venta de valores. Consulte a un profesional antes de tomar decisiones de inversión.</p>
     </footer>
@@ -240,9 +240,9 @@
     </script>
     <script>
     {
-        // 1) Worker de Cloudflare (cloudflare/worker.js), 2) copia de GitHub Actions, 3) copia del repo.
+        // 1) Worker de Cloudflare (cloudflare/worker.js), 2) copia de GitHub Actions (rama datos).
         const WORKER = '/api/noticias';
-        const FUENTES = [WORKER, 'https://raw.githubusercontent.com/wmoreno0814/mdinvestment/datos/news.json', './news.json'];
+        const FUENTES = [WORKER, 'https://raw.githubusercontent.com/wmoreno0814/mdinvestment/datos/news.json'];
         // Cinco Días permite leer su feed desde el navegador: esa fuente va siempre en directo.
         const DIRECTO = 'https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/mercados-financieros/portada';
         const ORDEN = ['Mercados', 'Acciones', 'Economía', 'Materias primas', 'Divisas', 'LatAm'];
