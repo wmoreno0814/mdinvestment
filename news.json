@@ -1,0 +1,751 @@
+{
+ "actualizado": "2026-12-26T18:28:42Z",
+ "noticias": [
+  {
+   "titulo": "Ecuador suma 101 muertos por las lluvias asociadas a El Niño y supera los 372.000 afectados",
+   "resumen": "Nuevos derrumbes en la provincia de Esmeraldas dejaron al menos 17 fallecidos durante la Navidad.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/ecuador/ecuador-suma-101-muertos-por-las-lluvias-asociadas-a-el-nino-y-supera-los-372000-afectados/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-26T16:22:46Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Petroleros rusos de GNL se apresuran a llegar a puertos de la UE antes del veto del 1 de enero",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/petroleros-rusos-de-gnl-se-apresuran-a-llegar-a-puertos-de-la-ue-antes-del-veto-del-1-de-enero-3974554",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-26T16:04:27Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Es Wall Street demasiado optimista para 2027?",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/es-wall-street-demasiado-optimista-para-2027-3974552",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T15:51:21Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Renault advierte a propietarios del Alpine A390 de no conducirlo",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/renault-advierte-a-propietarios-del-alpine-a390-de-no-conducirlo-3974549",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-26T15:46:22Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Estudio estima 34.800 fallecidos por terremotos en Venezuela, cinco veces más que la cifra oficial",
+   "resumen": "Seis meses después del doble sismo, el Gobierno mantiene como último registro 6.509 muertos, mientras familiares y voluntarios todavía buscan cuerpos entre los escombros.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/venezuela/estudio-privado-estima-34800-fallecidos-por-terremotos-en-venezuela-cinco-veces-mas-que-la-cifra-oficial/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-26T14:49:09Z",
+   "tickers": []
+  },
+  {
+   "titulo": "La multimillonaria heredera de una empresa de papas fritas quiere abandonar la empresa por tensiones familiares",
+   "resumen": "Eleanor McCain afirma que sus familiares la han marginado y que no le comprarán sus acciones de McCain Foods a un precio justo, ni le permiten venderlas a nadie más.",
+   "url": "https://www.bloomberglinea.com/negocios/la-multimillonaria-heredera-de-una-empresa-de-papas-fritas-quiere-abandonar-la-empresa-por-tensiones-familiares/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Acciones",
+   "fecha": "2026-12-26T13:54:33Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Carnaval de Brasil se enfrenta a la amenaza de la viruela del simio y el poco acceso a las vacunas",
+   "resumen": "Las festividades añaden urgencia a los esfuerzos por contener el virus, que se propaga principalmente a través del contacto físico cercano.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/brasil/carnaval-de-brasil-se-enfrenta-a-la-amenaza-de-la-viruela-del-simio-y-el-poco-acceso-a-las-vacunas/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-26T13:13:59Z",
+   "tickers": []
+  },
+  {
+   "titulo": "La Navidad en Colombia se modera: cae gasto en restaurantes y entretenimiento y el Black Friday perdió fuerza",
+   "resumen": "El gasto en restaurantes baja 8,6% y el de entretenimiento, 7,6%, según BBVA Research. En noviembre, el Black Friday ya había mostrado menos fuerza que en 2025.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/la-navidad-en-colombia-se-modera-cae-gasto-en-restaurantes-y-entretenimiento-y-el-black-friday-perdio-fuerza/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-26T11:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Militares iraníes informan de cuatro petroleros en llamas tras chocar con minas cerca del Estrecho",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/iran-afirma-que-un-tercer-petrolero-arde-tras-impactar-una-mina-al-este-de-ormuz-3974542",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T10:26:49Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Aerolíneas Japan Airlines y ANA cancelan 117 vuelos por nevada en Japón",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/aerolineas-japan-airlines-y-ana-cancelan-117-vuelos-por-nevada-en-japon-3974539",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-26T08:14:01Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Etiopía rechaza acusaciones de ataques de las RSF desde su territorio",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/etiopia-rechaza-acusaciones-de-ataques-de-las-rsf-desde-su-territorio-3974537",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T08:05:38Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Previsión de Citi para USD/JPY en 2027: tipos y objetivos",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/prevision-usdjpy-de-citi-para-2027-tipos-de-interes-y-objetivos-3974535",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-26T07:33:52Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Mecenas de la IA, asesor de Trump y promotor de ‘chatbots’ pornográficos: ¿Quién es Marc Andreessen?",
+   "resumen": "Una investigación independiente detalla a ocho empresas financiadas por el inversor, entre ellas una que simulaba conversaciones sexuales con menores",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/mecenas-de-la-ia-asesor-de-trump-y-promotor-de-chatbots-pornograficos-quien-es-marc-andreessen.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-26T04:45:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Corea del Sur inicia el diseño de su primer submarino nuclear",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/corea-del-sur-inicia-el-diseno-de-su-primer-submarino-nuclear-3974533",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T04:36:53Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los valores favoritos de los gestores para invertir en 2027",
+   "resumen": "Entre las españolas que más gustan están ArcelorMittal, Aena, IAG, Solaria, Naturgy, Endesa e Indra",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-26/los-valores-favoritos-de-los-gestores-para-invertir-en-2027.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-26T04:30:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Buque de guerra de EE.UU. avistado frente a las costas de Cuba",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/buque-de-guerra-de-eeuu-avistado-frente-a-las-costas-de-cuba-3974531",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T04:29:24Z",
+   "tickers": []
+  },
+  {
+   "titulo": "China acelera las normas sobre datos para IA y crea un mercado nacional",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/china-acelera-las-normas-sobre-datos-para-ia-y-crea-un-mercado-nacional-3974529",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T04:09:58Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Reino Unido prohibirá patrocinios de apuestas sin licencia desde 2027",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/reino-unido-prohibira-patrocinios-de-apuestas-sin-licencia-desde-2027-3974526",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-26T00:26:02Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Kataib Hezbolá reivindica un ataque a una base de EE.UU. en Kuwait tras el ataque en Irak",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/kataib-hezbola-reivindica-un-ataque-a-una-base-de-eeuu-en-kuwait-tras-ofensiva-en-irak-3974524",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-25T23:16:52Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Rusia ataca Kiev horas después del fin del alto el fuego navideño",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/rusia-ataca-kiev-horas-despues-del-fin-del-alto-el-fuego-navideno-3974522",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-25T23:09:31Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Un proyectil impacta contra un petrolero frente a Al Jubail, Arabia Saudí",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/un-proyectil-impacta-contra-un-petrolero-frente-a-al-jubail-arabia-saudi-3974514",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-25T16:34:02Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Inflación, tasas de interés y dólar: las apuestas del mercado en Colombia para 2027 y 2028",
+   "resumen": "Los analistas consultados por el Banco de la República prevén que la inflación seguirá lejos de la meta del 3%, mientras que las tasas de interés permanecerán en niveles de dos dígitos durante todo 2027.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/inflacion-tasas-de-interes-y-dolar-las-apuestas-del-mercado-en-colombia-para-2027-y-2028/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-25T11:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Aduana de Corea del Sur detecta hackeo con IA que expuso datos personales",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/aduana-de-corea-del-sur-detecta-hackeo-con-ia-que-expuso-datos-personales-3974503",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-25T10:49:52Z",
+   "tickers": []
+  },
+  {
+   "titulo": "China advierte de \"contramedidas\" ante las nuevas normas de exportación de chips de EE.UU.",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/china-advierte-de-contramedidas-ante-las-nuevas-normas-de-exportacion-de-chips-de-eeuu-3974497",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-25T08:49:48Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El yuan chino se debilita ante el temor a una guerra comercial por los chips",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/el-yuan-chino-se-debilita-ante-el-temor-a-una-guerra-comercial-por-los-chips-3974495",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-25T08:07:09Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Por qué el dólar no tocaría el techo de la banda en 2027 y los bonos que recomienda Facimex",
+   "resumen": "Adrián Yarde Buller, economista jefe de la sociedad de bolsa, habló con Bloomberg Línea en La Estrategia del Día Argentina sobre tasas, reservas, riesgo electoral y cómo armar una cartera según el resultado esperado.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/por-que-el-dolar-no-tocaria-el-techo-de-la-banda-en-2027-y-los-bonos-que-recomienda-facimex/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-25T08:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "China planea aumentar el gasto fiscal en 2027 para impulsar el crecimiento",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/china-planea-aumentar-el-gasto-fiscal-en-2027-para-impulsar-el-crecimiento-93CH-3974490",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T06:19:15Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Las acciones de Japón Tobacco suben tras el respaldo de Imperial Brands a la oferta conjunta con Altria",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-japon-tobacco-suben-tras-el-respaldo-de-imperial-brands-a-la-oferta-conjunta-con-altria-3974488",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T05:38:58Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Por qué sube hoy la acción de Japan Tobacco?",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-japan-tobacco-93CH-3974485",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T05:33:21Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Por qué las acciones de Toyo Engineering se disparan hoy?",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/por-que-las-acciones-de-toyo-engineering-se-disparan-hoy-93CH-3974487",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T05:31:50Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Cuánto crecerá cada país de América Latina y el Caribe en 2027? Las proyecciones",
+   "resumen": "El FMI y la Cepal anticipan una aceleración moderada de la economía regional en 2027. Guyana y Venezuela liderarían el crecimiento, mientras que Cuba seguiría en contracción.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/cuanto-crecera-cada-pais-de-america-latina-y-el-caribe-en-2027-las-proyecciones/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-25T05:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "2027, el año de la verdad para las inversiones en IA",
+   "resumen": "El riesgo de burbuja de valoración se disipa a medida que caen las cotizaciones de las tecnológicas. Las dudas se centran en la financiación y en la rentabilidad que ofrece la inteligencia artificial a las empresas",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-25/2027-el-ano-de-la-verdad-para-las-inversiones-en-ia.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-25T04:30:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Las acciones de tierras raras chinas suben ante el riesgo de represalias por las restricciones de chips de EE.UU.",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/las-acciones-de-tierras-raras-chinas-suben-ante-el-riesgo-de-represalias-por-las-restricciones-de-chips-de-eeuu-3974484",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T04:24:49Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Softbank paraliza los planes de OPV de su centro de datos de IA",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/softbank-paraliza-los-planes-de-opv-de-su-centro-de-datos-de-ia-3974481",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T03:52:05Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El Nikkei cae por las pérdidas en semiconductores; China retrocede",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/el-nikkei-cae-por-las-perdidas-en-semiconductores-china-retrocede-3974478",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-25T03:20:03Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Pemex busca asociación con empresa privada para construir biorrefinería en México",
+   "resumen": "La búsqueda de un socio privado también implica convencerlo de adaptarse a los esquemas de financiamiento de Pemex.La búsqueda de un socio privado también implica convencerlo de adaptarse a los esquemas de…",
+   "url": "https://www.bloomberglinea.com/latinoamerica/mexico/pemex-busca-asociacion-con-empresa-privada-para-construir-biorrefineria-en-mexico/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-24T23:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Citi eleva el precio objetivo de Celsius a 48 dólares y ve recuperación de marca",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/citi-eleva-el-precio-objetivo-de-celsius-a-48-dolares-y-ve-recuperacion-de-marca-3974471",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-24T22:15:37Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Vaca Muerta: récord de petróleo, más de US$100.000 millones en inversiones y los megaproyectos exportadores que llegan en 2027",
+   "resumen": "Las exportaciones argentinas de crudo podrían crecer casi un 40% en volumen el próximo año. Los nuevos oleoductos, el inicio de las exportaciones de GNL y las inversiones bajo el RIGI anticipan otro salto para el sector…",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/vaca-muerta-record-de-petroleo-mas-de-us100000-millones-en-inversiones-y-los-megaproyectos-exportadores-que-llegan-en-2027/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-24T20:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Las Bolsas cierran Nochebuena con alzas suaves y el Ibex los 19.500 puntos",
+   "resumen": "El selectivo español ha avanzado un 0,34% con una subida semanal del 2,8%. La tregua comercial entre Estados Unidos y China ha sido el motor del optimismo",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/la-bolsa-y-el-ibex-35.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T18:37:48Z",
+   "tickers": []
+  },
+  {
+   "titulo": "S&P 500 y acciones de chips caen tras anuncio de Trump sobre ley de exportación",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/sp-500-y-acciones-de-chips-caen-tras-anuncio-de-trump-sobre-ley-de-exportacion-3974454",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-24T18:05:13Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Ford revierte su advertencia y alerta de fugas de escape al conducir",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/ford-revierte-su-advertencia-y-alerta-de-fugas-de-escape-al-conducir-3974450",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-24T17:39:12Z",
+   "tickers": [
+    "NYSE:F"
+   ]
+  },
+  {
+   "titulo": "Orange y Morrison firman acuerdos definitivos para su ’joint venture’ de centros de datos en Francia",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/orange-y-morrison-firman-acuerdos-definitivos-para-su-joint-venture-de-centros-de-datos-en-francia-3974449",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-24T17:39:07Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Por qué sube hoy la acción de MARA Holdings?",
+   "resumen": "",
+   "url": "https://es.investing.com/news/stock-market-news/por-que-sube-hoy-la-accion-de-mara-holdings-93CH-3974442",
+   "fuente": "Investing.com",
+   "categoria": "Acciones",
+   "fecha": "2026-12-24T17:12:37Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los regalos que dejan los mercados debajo del árbol de Navidad y cómo aprovecharlos en 2027",
+   "resumen": "Desde acciones que subieron más de un 600% hasta oportunidades en renta fija que no se veían en décadas, los mercados dejaron varias sorpresas bajo el árbol de Navidad.",
+   "url": "https://www.bloomberglinea.com/mercados/los-regalos-que-dejan-los-mercados-debajo-del-arbol-de-navidad-y-como-aprovecharlos-en-2027/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T17:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar canadiense estable en Nochebuena por preocupaciones de crecimiento y fortaleza del dólar estadounidense",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/dolar-canadiense-estable-en-nochebuena-por-preocupaciones-de-crecimiento-y-fortaleza-del-dolar-estadounidense-3974429",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-24T16:20:09Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El déficit presupuestario de Canadá se reduce en los primeros siete meses de 2026/27",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/el-deficit-presupuestario-de-canada-se-reduce-en-los-primeros-siete-meses-de-202627-3974424",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-24T16:03:34Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Deberías invertir en oro? Descúbrelo ahora con estas 5 preguntas y con la IA",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/deberias-invertir-en-oro-descubrelo-ahora-con-estas-5-preguntas-y-con-la-ia-3974356",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-24T14:20:09Z",
+   "tickers": [
+    "OANDA:XAUUSD"
+   ]
+  },
+  {
+   "titulo": "Mattel vs. Hasbro: un juego de cartas le gana la partida a Barbie en Wall Street esta Navidad",
+   "resumen": "El auge de las cartas coleccionables y tres años de retrocesos en las ventas de Barbie explican parte de la brecha en el desempeño bursátil de las dos jugueteras.",
+   "url": "https://www.bloomberglinea.com/mercados/mattel-vs-hasbro-un-juego-de-cartas-le-gana-la-partida-a-barbie-en-wall-street-esta-navidad/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T14:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Un “bazooka” menor al que anuncia Milei y por qué el desempleo no bajaría en 2027, según Bulat",
+   "resumen": "El economista de Invecq analizó en La Estrategia del Día Argentina la recompra de deuda que estudia Caputo, el impacto del nuevo respaldo de los Estados Unidos, y anticipó cómo podría evolucionar el riesgo país en 2027.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/un-bazooka-menor-al-que-anuncia-milei-y-por-que-el-desempleo-no-bajaria-en-2027-segun-bulat/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-24T13:43:22Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El trigo de Euronext sube levemente tras la prórroga rusa de la exención arancelaria",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/el-trigo-de-euronext-sube-levemente-tras-la-prorroga-rusa-de-la-exencion-arancelaria-93CH-3974329",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-24T13:39:30Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El RBI vende 23.800 millones de dólares netos en el mercado de divisas en octubre",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/el-rbi-vende-23800-millones-de-dolares-netos-en-el-mercado-de-divisas-en-octubre-93CH-3974324",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-24T13:33:27Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los rendimientos de EE.UU. se mantienen por encima del 5% tras marcar máximos de dos semanas",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/los-rendimientos-de-eeuu-se-mantienen-por-encima-del-5-tras-marcar-maximos-de-dos-semanas-3974306",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-24T13:14:44Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los 5 grandes temas que movieron la agenda económica colombiana en el 2026",
+   "resumen": "El cambio de Gobierno, el repunte de la inflación, los desafíos de la reconstrucción tras el terremoto y la necesidad de recuperar la inversión y sanear las finanzas públicas marcaron la discusión económica del año.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/los-5-grandes-temas-que-movieron-la-agenda-economica-colombiana-en-el-2026/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-24T11:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El BCE probablemente pausará las subidas de tipos en su próxima reunión",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/el-bce-probablemente-pausara-las-subidas-de-tipos-en-su-proxima-reunion-3974224",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-24T10:37:21Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El gas europeo cae a mínimos de 4 meses tras las declaraciones de Trump sobre Irán",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/el-gas-europeo-cae-a-minimos-de-4-meses-tras-las-declaraciones-de-trump-sobre-iran-3974208",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-24T09:38:03Z",
+   "tickers": []
+  },
+  {
+   "titulo": "La inflación en EE.UU. se mantiene elevada y se prorroga la tregua comercial Washington-Pekín",
+   "resumen": "",
+   "url": "https://es.investing.com/news/economy-news/la-inflacion-en-eeuu-se-mantiene-elevada-y-se-prorroga-la-tregua-comercial-washingtonpekin-3974205",
+   "fuente": "Investing.com",
+   "categoria": "Economía",
+   "fecha": "2026-12-24T09:02:51Z",
+   "tickers": []
+  },
+  {
+   "titulo": "De Latam a Itaú: 24 acciones para regalar en Navidad y apostar por América Latina en 2027",
+   "resumen": "La lista de regalos de los especialistas de cinco firmas de inversión incluye aerolíneas, tecnológicas, bancos y hasta una alternativa para regalar exposición a todo un mercado esta Navidad.",
+   "url": "https://www.bloomberglinea.com/mercados/de-latam-a-itau-24-acciones-para-regalar-en-navidad-y-apostar-por-america-latina-en-2027/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T08:00:00Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Ambiente prenavideño",
+   "resumen": "Crecimiento económico benigno",
+   "url": "https://cincodias.elpais.com/mercados-financieros/caracter-independiente/2026-12-24/ambiente-prenavideno.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T07:16:51Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El dólar cede terreno mientras la tregua comercial fortalece al yuan",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/divisas-asiaticas-suben-y-el-dolar-retrocede-tras-datos-de-inflacion-de-eeuu-won-y-yuan-lideran-alzas-3974148",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-24T04:56:55Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Un 2027 volátil: Kutxabank alerta del riesgo de crédito y liquidez en la IA",
+   "resumen": "La entidad mantiene una visión positiva sobre la renta variable en 2027, aunque prefiere la Bolsa europea a la estadounidense. Ve a Francia como principal foco de tensión soberana europea",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/un-2027-volatil-kutxabank-alerta-del-riesgo-de-credito-y-liquidez-en-la-ia.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T04:30:01Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Logista, ante el vértigo de perder el atractivo de su dividendo",
+   "resumen": "Altria descarta una opa sobrevenida por la española en su ofensiva por Imperial Brands y los analistas advierten de los riesgos de perder los acuerdos con su principal accionista",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-24/logista-ante-el-vertigo-de-perder-el-atractivo-de-su-dividendo.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-24T04:30:01Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El precio del oro sube mientras el dólar retrocede e inversores evalúan la inflación en EE.UU.",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/los-precios-del-oro-mixtos-ante-datos-de-gasto-en-eeuu-y-perspectivas-de-la-fed-3974139",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-24T03:38:02Z",
+   "tickers": [
+    "OANDA:XAUUSD"
+   ]
+  },
+  {
+   "titulo": "El petróleo extiende pérdidas mientras los flujos por Ormuz siguen firmes",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/el-petroleo-mantiene-perdidas-mientras-los-traders-sopesan-riesgos-en-oriente-proximo-3974130",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-24T02:02:24Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Recompra de bonos soberanos argentinos apuntaría a títulos largos, dice Milei a Rosemblat",
+   "resumen": "En una entrevista con Pedro Rosemblat, el presidente dio detalles sobre qué papeles buscaría recomprar el Gobierno.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/recompra-de-bonos-soberanos-argentinos-apuntaria-a-titulos-largos-dice-milei-a-rosemblat/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-23T21:49:52Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Wall Street sube y recupera terreno antes de Navidad con el impulso de las tecnológicas",
+   "resumen": "La recuperación de las acciones tecnológicas y el repunte del consumo estadounidense impulsaron a Wall Street, pese a las expectativas de nuevas alzas de tasas de la Fed en 2027.",
+   "url": "https://www.bloomberglinea.com/mercados/wall-street-opera-mixto-mientras-inversionistas-evaluan-datos-de-inflacion-y-restricciones-a-chips/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Mercados",
+   "fecha": "2026-12-23T21:02:50Z",
+   "tickers": []
+  },
+  {
+   "titulo": "La plataforma cripto Bitget obtiene la autorización MiCA",
+   "resumen": "La empresa ha sido autorizada por la Autoridad del Mercado Financiero de Austria y ha establecido su sede en Viena",
+   "url": "https://cincodias.elpais.com/criptoactivos/2026-12-23/la-plataforma-cripto-bitget-obtiene-la-autorizacion-mica.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-23T17:22:45Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Gobierno de Milei aclara que no usará el swap con China para el pago de deuda de enero: de donde saldrán los fondos",
+   "resumen": "El secretario de Finanzas, Federico Furiase, aseguró que no se utilizarán los US$1.788 millones que el Banco Central argentino le solicitó a su par de la República Popular China (PBOC) para los pagos de capital.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/argentina/gobierno-de-milei-aclara-que-no-usara-el-swap-con-china-para-el-pago-de-deuda-de-enero-de-donde-saldran-los-fondos/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-23T17:18:03Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El Ibex busca los 19.500 puntos tras un minirally navideño del 4,4% con cinco sesiones al alza",
+   "resumen": "El precio del barril de ‘brent’ recorta un 3%",
+   "url": "https://cincodias.elpais.com/mercados-financieros/2026-12-23/la-bolsa-y-el-ibex-35.html",
+   "fuente": "Cinco Días",
+   "categoria": "Mercados",
+   "fecha": "2026-12-23T17:10:47Z",
+   "tickers": []
+  },
+  {
+   "titulo": "La deuda para financiar la IA crecería 40% en 2027 y podría escalar a US$940.000 millones",
+   "resumen": "Morgan Stanley prevé que 2027 marque el pico de emisiones de los gigantes de la nube en este ciclo de inversión, mientras los chips ganan protagonismo como respaldo del financiamiento.",
+   "url": "https://www.bloomberglinea.com/mercados/la-deuda-para-financiar-la-ia-creceria-40-en-2027-y-podria-escalar-a-us940000-millones/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Mercados",
+   "fecha": "2026-12-23T16:36:17Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Dólar en Colombia en 2027 tras la Ley de Rescate: cuánto proyectan los analistas y de qué depende que suba",
+   "resumen": "El mercado proyecta un dólar cercano a los COP$3.500 al cierre de 2027, pero la suficiencia del ajuste fiscal, las tasas de interés en EE. UU. y los precios del petróleo podrían encarecer la divisa.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/dolar-en-colombia-en-2027-tras-la-ley-de-rescate-cuanto-proyectan-los-analistas-y-de-que-depende-que-suba/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-23T16:21:44Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Las reservas de crudo y combustible de EE.UU. suben según los datos semanales de la EIA",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/las-reservas-de-crudo-y-combustible-de-eeuu-suben-segun-los-datos-semanales-de-la-eia-93CH-3973804",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-23T16:06:50Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Las divisas latinoamericanas, mixtas ante la persistente presión inflacionaria",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/las-divisas-latinoamericanas-mixtas-ante-la-persistente-presion-inflacionaria-93CH-3973801",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-23T16:04:25Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los horarios de las bolsas de valores en Colombia, México, Argentina y Brasil este 24 y 25 de diciembre",
+   "resumen": "México y Perú cerrarán sus mercados al mediodía, mientras que Brasil suspenderá la negociación de acciones desde Nochebuena. Así operarán las principales bolsas latinoamericanas el 24 y 25 de diciembre.",
+   "url": "https://www.bloomberglinea.com/mercados/los-horarios-de-las-bolsas-de-valores-en-colombia-mexico-argentina-y-brasil-este-24-y-25-de-diciembre/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "Mercados",
+   "fecha": "2026-12-23T15:45:25Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Cómo ve Citi la evolución del índice dólar estadounidense",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/como-ve-citi-la-evolucion-del-indice-dolar-estadounidense-3973751",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-23T15:06:18Z",
+   "tickers": []
+  },
+  {
+   "titulo": "¿Minería en la Amazonía colombiana? Copper Giant proyecta inversiones por US$2.240 millones en Putumayo",
+   "resumen": "La canadiense contempla desarrollar una mina de cobre y molibdeno a cielo abierto en tres etapas, con la que Colombia podría multiplicar por 15 su producción cuprífera. El proyecto aún requiere licencia ambiental.",
+   "url": "https://www.bloomberglinea.com/latinoamerica/colombia/mineria-en-la-amazonia-colombiana-copper-giant-proyecta-inversiones-por-us2240-millones-en-putumayo/",
+   "fuente": "Bloomberg Línea",
+   "categoria": "LatAm",
+   "fecha": "2026-12-23T14:03:32Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los precios del gas natural europeo caen por las declaraciones de Trump sobre Irán",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/los-precios-del-gas-natural-europeo-caen-por-las-declaraciones-de-trump-sobre-iran-3973523",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-23T11:57:32Z",
+   "tickers": []
+  },
+  {
+   "titulo": "La libra cede terreno mientras el dólar se fortalece antes de los datos de inflación de EE.UU.",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/la-libra-cede-terreno-mientras-el-dolar-se-fortalece-antes-de-los-datos-de-inflacion-de-eeuu-3973417",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-23T10:01:16Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Perpetual enfrenta acción judicial de KKR por acuerdo cancelado de 2.180 millones de dólares australianos",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/perpetual-enfrenta-accion-judicial-de-kkr-por-acuerdo-cancelado-de-2180-millones-de-dolares-australianos-3973327",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-23T06:49:20Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El dólar estadounidense se fortalece tras datos de inflación más altos de lo esperado",
+   "resumen": "",
+   "url": "https://es.investing.com/news/forex-news/las-divisas-asiaticas-se-mantienen-estables-mientras-el-dolar-roza-maximos-de-21-meses-3973301",
+   "fuente": "Investing.com",
+   "categoria": "Divisas",
+   "fecha": "2026-12-23T04:33:49Z",
+   "tickers": []
+  },
+  {
+   "titulo": "Los precios del oro, volátiles tras un IPC de EE.UU. más alto de lo esperado en noviembre",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/el-oro-se-mantiene-cerca-de-minimos-recientes-ante-el-alza-del-petroleo-3973285",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-23T02:15:20Z",
+   "tickers": [
+    "OANDA:XAUUSD"
+   ]
+  },
+  {
+   "titulo": "El petróleo rompe su racha alcista de cinco días tras descartar Trump un ataque inminente a Irán",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/el-petroleo-se-estabiliza-tras-subir-un-3-por-ataques-en-oriente-proximo-3973238",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-23T01:26:13Z",
+   "tickers": []
+  },
+  {
+   "titulo": "El trigo europeo cae ante mejores perspectivas de exportación en el Mar Negro",
+   "resumen": "",
+   "url": "https://es.investing.com/news/commodities-news/el-trigo-europeo-cae-ante-mejores-perspectivas-de-exportacion-en-el-mar-negro-93CH-3972964",
+   "fuente": "Investing.com",
+   "categoria": "Materias primas",
+   "fecha": "2026-12-22T18:59:25Z",
+   "tickers": []
+  }
+ ]
+}
